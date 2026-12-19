@@ -1,0 +1,5 @@
+# Ignorar arquivos temporários e logs de testes
+*.log
+*.tmp
+medusa_ftp_results.txt
+.DS_Store
